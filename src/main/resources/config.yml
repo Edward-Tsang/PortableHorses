@@ -1,0 +1,14 @@
+debug: false
+store-inventory: true
+allow-nested-saddles: false
+auto-saddle: true
+store-armor: true
+require-special-saddle: false
+craft-special-saddle: false
+recipe-extra-item: ENDER_PEARL
+use-permissions: true
+allow-saddle-removal: true
+prevent-horse-theft: false
+prevent-horse-damage: false
+theft-prevention-expiry: 30d
+require-clearing-to-spawn: true
